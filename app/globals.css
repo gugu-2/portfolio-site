@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+    font-weight: 300;
+  }
+}
+
+@layer components {
+  .slider {
+    border-radius: 0;
+  }
+
+  .slider::-webkit-slider-thumb {
+    appearance: none;
+    height: 20px;
+    width: 6px;
+    border-radius: 0;
+    background: #000;
+    cursor: pointer;
+  }
+
+  .slider::-moz-range-thumb {
+    height: 20px;
+    width: 6px;
+    border-radius: 0;
+    background: #000;
+    cursor: pointer;
+    border: none;
+  }
+}
